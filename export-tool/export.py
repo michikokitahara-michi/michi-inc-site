@@ -82,6 +82,7 @@ BLOBS = {
     '3e4d4145210c18024d54aa88ac47affc': 'visuals/moy-2026-judges.jpg',
     '28aaf6c86b4037063ff045c740e2d116': 'visuals/meetalive-67.jpg',
     '840998c7300aa248837fbd893dc85dbe': 'visuals/xtrend-college-gongcha.jpg',
+    '7d501a0ad1c7214d698f30ed74b88bbc': 'visuals/waseda-mba-2026.jpg',
     'f144264ef4f15e97b220522b2d714cce': 'visuals/marketingx-2026-maiko-a1.jpg',
     '43544fd8adfcb48d82e5a3d073c5dd35': 'visuals/marketingx-2026-maiko.jpg',
     'ec9e20c1f4fc848a543f05838d78d3be': 'visuals/marketingx-2026-maiko-2.jpg',

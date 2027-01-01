@@ -76,6 +76,8 @@ PERSON_LD = {
 }
 
 BLOBS = {
+    '5583ad7b779ae35f2a57bcf92bb2f9da': 'talks/markezine-day-2027-spring.jpg',
+    '6f4da968ddb08f4a1b673db6183834b0': 'talks/markezine-day-2027-spring-2.jpg',
     '88a9523a1b382980dff2e9770224c04b': 'visuals/cjpf-lab-2026-12.jpg',
     '3db9d0673a6d4f2330b10af7abba98fe': 'visuals/cstation-2026-10.jpg',
     '0e844b983b63913ae2bd2ee740d94bd3': 'visuals/moy-2026-logo.jpg',

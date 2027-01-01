@@ -1,6 +1,6 @@
 """Create translated copies of the design pages: michi/project_<lang>/ from michi/project/ using work/<lang>.json"""
 import json, re, sys, os, glob, shutil
-SCR = '/tmp/claude-0/-home-claude/c688d5d6-9989-53bd-beaf-fcf58ec780d4/scratchpad'
+SCR = os.environ.get('MICHI_WORK') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 lang = sys.argv[1]
 d = json.load(open(f'{SCR}/export-tool/i18n/{lang}.json', encoding='utf-8'))
 src = f'{SCR}/michi/project'; dst = f'{SCR}/michi/project_{lang}'

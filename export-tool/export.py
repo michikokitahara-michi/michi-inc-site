@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment, Tag
 from bs4.element import Stylesheet, Script
 from phrases import phrases
 
-SCR = '/tmp/claude-0/-home-claude/c688d5d6-9989-53bd-beaf-fcf58ec780d4/scratchpad'
+SCR = os.environ.get('MICHI_WORK') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANG = os.environ.get('SITE_LANG', 'ja')
 PROJ = f'{SCR}/michi/project' + ('' if LANG == 'ja' else f'_{LANG}')
 OUT_ROOT = f'{SCR}/site'

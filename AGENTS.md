@@ -67,6 +67,7 @@ cd ../site-src && git add -A && git commit -m "…" && git push origin source
 
 ### メディア掲載（MEDIA）を追加する
 同じ3ファイルの `const articles = [` に追加する。日付の新しい順。**MIDOT関連の記事は一番最後**。
+**トップページのMEDIA欄にはオーナー（MICHI）が掲載を明示的に承認した記事だけを載せる。** 新着記事を追加しても `design/Main.dc.html` の `articlesTop` の選定リストは自動で変更しない。
 
 ```js
 { source: '媒体名', date: '2026.12.23', title: '記事タイトル', url: 'https://…', img: '/_blob/<md5>', ar: '3 / 2', pos: 'center 40%' },
@@ -97,7 +98,8 @@ cd ../site-src && git add -A && git commit -m "…" && git push origin source
 - URLの `?utm_…`・`?fbclid=…`・`_gl=…` などの計測用パラメータは外してから載せる。
 - 日付の曜日などが公式情報と食い違うときは、公式ページの表記を優先し、オーナーに確認する。
 - 見本を見せてから反映してほしい、と言われた修正は、反映前に案を出す。
-- 登壇は日付の新しい順、未来のものは UPCOMING 付きで一番上。
+- 登壇は日付の新しい順、未来のものは UPCOMING 付きで一番上。新着登壇はTALKS一覧とトップページのTALKS欄（画像付き新着8件）に必ず反映する。
+- MEDIAの新着はMEDIA一覧のみに反映し、トップページのMEDIA欄はオーナーが掲載を決めるまで変更しない。
 
 ## 5. その他の設定
 - お問い合わせフォーム: Web3Forms（件名は「【ご相談の種類】…」に自動で変わる。売り込みお断り文・必須チェック・hCaptcha あり）
